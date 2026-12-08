@@ -7,5 +7,5 @@
   date: "2026-12-07",
   hidden: true,
   body:
-`In time of wanting to have someone by my side - help me trust You with that desire. Give me the courage to take a small step and the grace to handle whatever comes of it.`,
+`In time of wanting someone by my side - help me trust You with that desire. Give me the courage to take a small step and the grace to handle whatever comes of it.`,
 });
