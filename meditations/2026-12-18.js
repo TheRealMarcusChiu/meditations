@@ -5,7 +5,6 @@
   slug: "2026-12-18",
   title: "Better is One Day in Your Courts",
   date: "2026-12-18",
-  hidden: true,
   body:
 `[[Let our eyes turn upon You, Let our eyes gaze upon Your beauty, so shall the things of earth grow strangely dim in the light of Your glory and grace. ||Song Lyric]]
 
